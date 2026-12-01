@@ -1,0 +1,9 @@
+Această secțiune este Politica noastră de confidențialitate privind datele de sănătate ale consumatorilor. Este disponibilă și ca pagină separată la [https://etcho.github.io/poopify-legal/ro/consumer-health-data/](https://etcho.github.io/poopify-legal/ro/consumer-health-data/).
+
+- **Datele de sănătate ale consumatorilor pe care le colectăm:** numai dacă activezi Sincronizarea în cloud: înregistrările de sănătate descrise în Secțiunea 2 (evacuări, simptome, durere, notițe despre medicamente și alimentație, informații despre ciclul menstrual, notițe), fără datele de localizare. Putem deduce, de asemenea, din identificatorii de analiză (Secțiunea 5), că folosești o aplicație legată de sănătate.
+- **Scop:** stocarea și sincronizarea înregistrărilor tale între dispozitivele tale și restaurarea lor, la solicitarea ta.
+- **Sursă:** direct de la tine, prin Aplicație.
+- **Partajare:** nu partajăm datele de sănătate ale consumatorilor cu terți sau afiliați. Ele sunt prelucrate numai de împuternicitul nostru, Google Cloud, pentru găzduirea serviciului.
+- **Consimțământ:** colectăm datele de sănătate ale consumatorilor numai cu consimțământul tău separat și explicit, dat în Aplicație înainte de activarea Sincronizării în cloud. Îl poți revoca oricând.
+- **Drepturile tale:** să confirmi dacă prelucrăm datele tale de sănătate ca consumator, să le accesezi, să obții lista tuturor terților și afiliaților cu care au fost partajate (niciunul), să le ștergi și să îți retragi consimțământul. Le poți exercita în Aplicație (Secțiunea 9.1) sau trimițând un e-mail la poopify.dev@gmail.com. Poți contesta orice decizie răspunzând la răspunsul nostru; dacă contestația este respinsă, poți contacta procurorul general (Attorney General) al statului tău.
+- **Nu vindem niciodată datele de sănătate ale consumatorilor.**

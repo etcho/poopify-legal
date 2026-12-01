@@ -13,12 +13,12 @@ English is the source language. The translations are written and kept in this re
 
 ## Translations
 
-Each app language has its own folder named with the Crowdin language code (`pt-BR/`, `es-ES/`, `fr/`, `it/`, `de/`, `nl/`, `pl/`, `cs/`, `sv-SE/`, `ru/`, `uk/`, `he/`, `hi/`, `ja/`, `ko/`, `zh-CN/`, `zh-TW/`) with the same four pages, published at `/<lang>/privacy-policy/` and so on. Section 12 of each translated privacy policy comes from `_includes/<lang>/consumer-health-data.md`.
+Each app language has its own folder named with the Crowdin language code (`pt-BR/`, `es-ES/`, `fr/`, `it/`, `de/`, `nl/`, `pl/`, `cs/`, `sv-SE/`, `ru/`, `uk/`, `he/`, `hi/`, `ja/`, `ko/`, `zh-CN/`, `zh-TW/`, and, added on 2026-12-01, `id/`, `ar/`, `tr/`, `ro/`, `nb/`) with the same four pages, published at `/<lang>/privacy-policy/` and so on. Section 12 of each translated privacy policy comes from `_includes/<lang>/consumer-health-data.md`.
 
 - Every translated page starts with a notice that the English version prevails, linking to it.
 - Menu names and buttons quoted in the texts must match the app's strings in that language (`www/lang/<lang>.js` in the app repository).
 - Links inside a translation point to the pages in the same language. Archived versions (`/1.0/`) exist only in English, so links to previous versions point to the English archive.
-- Hebrew pages wrap the content in `<div dir="rtl" markdown="1">`.
+- Hebrew and Arabic pages wrap the content in `<div dir="rtl" markdown="1">`.
 - The current English pages start with `{% include languages.md page="..." %}`, a bar linking to the same document in every language, and the home page (`index.md`) has a table with every language. When adding a language, add it to both.
 - When a new English version is published, update every translation (Version, Effective date, Version history) in the same commit, so a language never shows an outdated text as current.
 
